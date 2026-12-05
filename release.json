@@ -1,0 +1,10 @@
+{
+  "hashes": {
+    "aarch64-apple-darwin": "sha256-LEijjdJtC8zokNrq5GKSGKJyDFlQJo09Gbv2VOzzu2k=",
+    "aarch64-unknown-linux-gnu": "sha256-q9TMT8BY9cqD6W6eEuNjdnW4aEEwPWncXGH/4Rg8h9g=",
+    "x86_64-apple-darwin": "sha256-CWhoKdAeyFdO6wmBLeFrCc0bRRa0sq1dKBkwvaA+ybA=",
+    "x86_64-unknown-linux-gnu": "sha256-RNhHT0NfzidrQ4fHWSWU+E+DzIM67W7jWngCpuquBKc="
+  },
+  "repository": "InnocentZero/topiary-markdown-fmt",
+  "tag": "v0.1.1"
+}
